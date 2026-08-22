@@ -1,16 +1,26 @@
-## Hi there 👋
+# Kenneth Cadano
 
-<!--
-**kennethcadano/kennethcadano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer, 14 years. I build and run the internal systems a
+garment manufacturer depends on — HR, timekeeping, payroll, quality, and
+production monitoring — across 10 factories in Cambodia and the Philippines,
+covering 30,000+ workers.
 
-Here are some ideas to get you started:
+Sole developer on all of it: requirements, architecture, build, deploy, support.
+When payroll is wrong, it's my problem and there's no team to escalate to.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently replacing a VB.NET/VS2008 HRIS with a modern web HRMS, and shipping
+AI-assisted production monitoring delivered over Telegram.
+
+**Working with:** TypeScript · React · Angular · Flutter · Kotlin · Java · PHP ·
+PostgreSQL · MySQL · MSSQL · MongoDB · Docker · self-hosted Linux
+
+**Open to:** remote (worldwide or APAC) and relocation with visa support.
+Filipino national based in Phnom Penh.
+
+📫 kennethcadano@gmail.com · [LinkedIn](https://www.linkedin.com/in/kennethcadano/)
+
+---
+
+Most of my work lives in private, employer-owned repositories. The write-ups
+below describe the architecture and the decisions behind those systems, without
+the source.

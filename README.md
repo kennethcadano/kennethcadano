@@ -1,22 +1,31 @@
 # Kenneth Cadano
 
-Full-stack developer, 14 years. I build and run the internal systems a garment and bags manufacturer depends on — Human Resource, Time Keeping, Payroll, Quality, and Production Monitoring — across 10 factories in Cambodia and the Philippines, covering 30,000+ workers.
+**Full-stack developer · 14 years · Enterprise systems for manufacturing**
 
-Sole developer on all of it: requirements, architecture, build, deploy, support. When payroll is wrong, it is my problem and there is no team to escalate to.
+I build and run the internal systems a garment and bags manufacturer depends on, across 10 factories in Cambodia and the Philippines, covering 30,000+ workers.
 
-Created a modern web based enterprise systems.
- - HRMS (Human Resource Management System)
- - ISS (Internal Source System)
- - QMS (Quality Management System)
- - PPMS (Production Planning Management System)
- - MTMS (Material Traceability Monitoring System)
+I'm the sole developer on all of it: requirements, architecture, build, deployment, and support. When payroll is wrong, it's my problem, and there is no team to escalate to.
 
-**Working with:** TypeScript · JavaScript · React · Angular · Flutter · Kotlin · Java · PHP · VB.NET · PostgreSQL · MySQL · MariaDB · MSSQL · MongoDB · DB2 · Docker · self-hosted Linux
+## Systems I've built
 
-**Also:** on-premises infrastructure
+| System | What it does |
+| --- | --- |
+| **HRMS** – Human Resource Management System | HR, time keeping, and payroll |
+| **ISS** – Internal Source System | Fabric warehouse with barcode tracking, quality inspections from fabric to finished garment, and compliance reporting |
+| **QMS** – Quality Management System | Quality management |
+| **PPMS** – Production Planning Management System | Production planning and shop-floor execution |
+| **MTMS** – Material Traceability Monitoring System | Traces material from supplier order through inspection and cutting to the sewing line |
+| **YarnLine** – Textile manufacturing ERP *(in development)* | Runs a textile mill from yarn to shipment: sales, purchasing, knitting, dyeing, stock, and costing, in English, Khmer, and Chinese |
 
-**Open to:** remote (worldwide or APAC) and relocation with visa support. Filipino national based in Phnom Penh, Cambodia.
+## Tech stack
 
-📫 kennethcadano@gmail.com · [LinkedIn](https://www.linkedin.com/in/kennethcadano/) · [GitLab](https://gitlab.com/kennethcadano)
+- **Languages:** TypeScript, JavaScript, Kotlin, Java, PHP, VB.NET
+- **Web and mobile:** React, React Router, Mantine, Angular, Flutter
+- **Databases:** PostgreSQL, SQL Server, MySQL, MariaDB, MongoDB, DB2
+- **Infrastructure:** Docker, self-hosted Linux, on-premises servers
 
----
+## Open to
+
+Remote roles (worldwide or APAC) and relocation with visa support. Filipino national based in Phnom Penh, Cambodia.
+
+📫 kennethcadano@gmail.com · [LinkedIn](https://www.linkedin.com/in/kennethcadano/)
